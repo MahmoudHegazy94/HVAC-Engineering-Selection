@@ -1,0 +1,23 @@
+{
+  "name": "HVAC Engineering Selection Platform",
+  "version": "1.0.0",
+  "owner_display": "ENG. M. HEGAZY",
+  "linkedin": "https://www.linkedin.com/in/mahmoud-hegazy-847867259/",
+  "modules": {
+    "selection_engine": "engine/selection-engine.js",
+    "catalog_database": "data/catalog.json",
+    "schema": "data/schema.json",
+    "ui": "index.html"
+  },
+  "v1_scope": {
+    "product_family": "Ceiling Diffusers",
+    "product": "Style 40",
+    "type": "Square Ceiling Diffuser – 4-Way"
+  },
+  "project_rules": {
+    "inch_to_mm": 25,
+    "sheet_clearance_mm": 50,
+    "airflow_shortfall_cfm": 5,
+    "vk_tolerance_fpm": 50
+  }
+}
